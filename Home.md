@@ -1,3 +1,5 @@
-# Acceleration Wiki
+# Acceleration
 
-Descriptions of most of the content in the mod. Still a WIP.
+A Mindustry content mod written in Kotlin. There is no general theme for the mod, but content may be split off into other mods. 
+
+*This wiki is still under development.*
