@@ -4,11 +4,11 @@
 
 ## Content
 
-### Blocks
+### [Blocks](https://github.com/NiChrosia/Acceleration/wiki/Blocks)
 
-### Items
+### [Items](https://github.com/NiChrosia/Acceleration/wiki/Items)
 
-### Liquids
+### [Liquids](https://github.com/NiChrosia/Acceleration/wiki/Liquids)
 
 ## Mechanics
 
