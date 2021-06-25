@@ -10,5 +10,4 @@
 
 ### [Liquids](https://github.com/NiChrosia/Acceleration/wiki/Liquids)
 
-## Mechanics
-
+### [Mechanics](https://github.com/NiChrosia/Acceleration/wiki/Mechanics)
